@@ -44,7 +44,7 @@
 &trans     &kp F11   &kp F12 &trans   &trans   &trans                       &trans      &trans    &trans    &trans      &trans    &kp END
 &kp CAPS   &trans    &trans  &trans   &trans   &trans                       &kp LEFT    &kp DOWN  &kp UP    &kp RIGHT   &kp PIPE  &kp GRAVE
 &kp INS    &trans    &trans  &trans   &trans   &trans  &trans    &trans     &kp KP_PLUS &kp MINUS &kp EQUAL  &trans     &kp BSLH  &kp TILDE   
-                             &kp HOME &kp END  &trans  &kp SPACE &trans     &kp PSCRN  &kp LNLCK     &kp DEL
+                             &kp HOME &kp END  &trans  &kp SPACE &kp SPACE     &kp PSCRN  &kp LNLCK     &kp DEL
 			>;
 
 			sensor-bindings = <&inc_dec_kp C_VOL_UP C_VOL_DN>;
@@ -69,3 +69,4 @@
 		};
 	};
 };
+
