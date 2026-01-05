@@ -41,8 +41,8 @@
 //                     |HOME  |END   |      |SPACE   |  |       |PrtScr|NumLk  |  DEL  |
 			bindings = <
 &kp GRAVE  &kp F1    &kp F2  &kp F3   &kp F4   &kp F5                       &kp F6      &kp F7    &kp F8    &kp F9      &kp F10   &kp HOME
-&trans     &kp F11   &kp F12 &trans   &trans   &trans                       &trans      &trans    &trans    &trans      &trans    &kp END
-&kp CAPS   &trans    &trans  &trans   &trans   &trans                       &kp LEFT    &kp DOWN  &kp UP    &kp RIGHT   &kp PIPE  &kp GRAVE
+&trans     &kp F11   &kp F12 &trans   &trans   &trans                       &trans      &trans    &kp UP    &trans      &trans    &kp END
+&kp CAPS   &trans    &trans  &trans   &trans   &trans                       &trans    &kp LEFT  &kp DOWN    &kp RIGHT   &kp PIPE  &kp GRAVE
 &kp INS    &trans    &trans  &trans   &trans   &trans  &trans    &trans     &kp KP_PLUS &kp MINUS &kp EQUAL  &trans     &kp BSLH  &kp TILDE   
                              &kp HOME &kp END  &trans  &kp SPACE &kp SPACE     &kp PSCRN  &kp LNLCK     &kp DEL
 			>;
@@ -69,4 +69,5 @@
 		};
 	};
 };
+
 
